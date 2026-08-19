@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pontos Turisticos do Brasil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho com Menu Flexbox e Hamburguer Responsivo -->
+  <header class="topo-site">
+    <nav class="menu-principal">
+      <h1 class="logo">Pontos Turisticos do Brasil</h1>
+
+      <!-- Controle do Menu Hambúrguer (CSS puro) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-icon" aria-label="Abrir Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="links-menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#noticias">Notícias</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Conteúdo Principal com CSS Grid -->
+  <main class="container-principal" id="noticias">
+    <h2 class="titulo-secao">Destaques do Dia</h2>
+
+    <div class="grade-portal">
+      <!-- Notícia em Destaque Principal -->
+      <article class="card-noticia destaque-principal">
+        <span class="tag-categoria">Cristo Redentor</span>
+        <h3>O Cristo Redentor é um dos monumentos mais famosos do Brasil.</h3>
+        <p>O Cristo Redentor fica a cerca de 710 metros acima do nível do mar, no topo do Morro do Corcovado.
+            <br>
+             A construção começou em 1926 e levou cerca de cinco anos.
+<br>
+Em 2007, o monumento foi escolhido como uma das Novas Sete Maravilhas do Mundo em uma votação internacional.
+<br>
+O local também proporciona uma vista panorâmica do Rio de Janeiro, incluindo regiões como a Baía de Guanabara, Pão de Açúcar e praias da cidade.
+
+<figure>
+
+    <img src="cristoredentor.jpg" alt="cristo redentor" width="220" height="220">
+</figure>
+
+</p>
+        <a href="#" class="btn-leia-mais">Leia mais</a>
+      </article>
+
+      <!-- Notícias Secundárias -->
+      <article class="card-noticia">
+        <span class="tag-categoria">Cataratas do Iguaçu</span>
+        <h3>As Cataratas do Iguaçu são um dos principais pontos turísticos naturais do Brasil</h3>
+        <p>As Cataratas são formadas por um conjunto de centenas de quedas d'água, cujo número varia conforme o volume do rio.
+            <br>
+A Garganta do Diabo é uma das partes mais impressionantes do conjunto.
+
+<br>
+O lado brasileiro oferece diferentes pontos de observação das quedas.
+
+<br>
+As Cataratas do Iguaçu são um dos destinos turísticos naturais mais conhecidos da América do Sul.</p>
+        <a href="#" class="btn-leia-mais">Leia mais</a>
+      </article>
+
+      <article class="card-noticia">
+        <span class="tag-categoria">Lençóis Maranhenses</span>
+        <h3>O Parque Nacional dos Lençóis Maranhenses é um dos destinos naturais mais impressionantes do Brasil</h3>
+        <p>As dunas podem alcançar dezenas de metros de altura.
+            <br>
+A paisagem muda constantemente devido à ação dos ventos.
+<br>
+As lagoas podem aumentar ou diminuir de tamanho ao longo do ano.
+<br>
+Em 2024, os Lençóis Maranhenses foram reconhecidos pela UNESCO como Patrimônio Natural Mundial.
+<br>
+É possível realizar passeios de 4x4, caminhadas e passeios de barco pela região</p>
+        <a href="#" class="btn-leia-mais">Leia mais</a>
+      </article>
+
+      <!-- Barra Lateral -->
+      <aside class="barra-lateral">
+        <h3>Mais Lidas</h3>
+        <ol class="lista-populares">
+          <li><a href="#"></a></li>
+          <li><a href="#"></a></li>
+          <li><a href="#"></a></li>
+          <li><a href="#"></a></li>
+        </ol>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Seção de Formulário (Newsletter) -->
+  <section class="secao-newsletter" id="newsletter">
+    <div class="container-newsletter">
+      <h2>Receba as Notícias em Primeira Mão</h2>
+      <p>Cadastre seu e-mail para receber boletins diários com as principais novidades da tecnologia.</p>
+
+      <form class="form-newsletter">
+        <div class="campo-grupo">
+          <label for="nome">Nome Completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="campo-grupo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </div>
+
+        <button type="submit" class="btn-enviar">Inscrever-se</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Rodapé Semântico -->
+  <footer class="rodape-site" id="contato">
+    <p>&copy; 2026 Portal de Notícias ETEC - Todos os direitos reservados.</p>
+    <p>Desenvolvido na disciplina de Programação Web 1.</p>
+  </footer>
+
+</body>
+</html>
