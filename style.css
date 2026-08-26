@@ -14,11 +14,11 @@ body {
 
 /* Header e Menu Responsivo (Flexbox) */
 .topo-site {
-  background-color: #ffbb00;
+  background-color: #003366;
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: 0 2px 8px rgb(233, 113, 0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 .menu-principal {
@@ -96,10 +96,10 @@ body {
 
 /* Cards de Notícia */
 .card-noticia {
-  background-color: #e0990049;
+  background-color: #ffffff;
   border-radius: 8px;
   padding: 20px;
-  box-shadow: 0 4px 6px rgba(255, 145, 0, 0.829);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -107,7 +107,7 @@ body {
 
 .destaque-principal {
   grid-column: span 2;
-  background-color: #004ffa1c;
+  background-color: #eef5ff;
   border-left: 6px solid #003366;
 }
 
